@@ -1,1 +1,210 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUSIC | ITSUKI YAMADA</title>
+  <link rel="icon" href="images/home/shikanosea.JPG" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ヘッダー */
+    header {
+      width: 100%;
+      height: 76px;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      padding: 0 8%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: #111111;
+      margin-right: 12%;
+    }
+    nav {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333333;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: opacity 0.2s;
+    }
+    nav a:hover,
+    nav a.active {
+      opacity: 0.45;
+    }
+
+    /* メインエリア */
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 24px 88px;
+    }
+    .page-title {
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #666666;
+      margin-bottom: 48px;
+    }
+
+    /* トラック・リリース一覧（2列グリッド） */
+    .music-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 56px 40px;
+    }
+    .track-card a {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      transition: opacity 0.2s;
+    }
+    .track-card a:hover {
+      opacity: 0.7;
+    }
+    .track-cover {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      background-color: #f5f5f5;
+      margin-bottom: 14px;
+    }
+    .track-title {
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+    .track-meta {
+      font-size: 0.76rem;
+      color: #777777;
+      letter-spacing: 0.08em;
+    }
+
+    /* ページ下部のプロフィール・SoundCloudリンク */
+    .music-footer-link {
+      margin-top: 72px;
+      padding-top: 28px;
+      border-top: 1px solid #eeeeee;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+    }
+    .music-footer-link a {
+      color: #111111;
+      text-decoration: none;
+      border-bottom: 1px solid #111111;
+      padding-bottom: 2px;
+      transition: opacity 0.2s;
+    }
+    .music-footer-link a:hover {
+      opacity: 0.5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 20px;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: #888888;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        height: auto;
+        padding: 18px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .logo {
+        margin-right: 0;
+      }
+      nav {
+        gap: 16px;
+      }
+      .music-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">ITSUKI yamada</a>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="plofile.html">PLOFILE</a>
+      <a href="music.html" class="active">MUSIC</a>
+      <a href="movie.html">MOVIE</a>
+      <a href="instalation.html">INSTALATION</a>
+      <a href="draw.html">DRAW</a>
+      <a href="photos.html">PHOTOS</a>
+     
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">MUSIC</h1>
+
+    <div class="music-grid">
+      <!-- 曲・リリース1 -->
+      <article class="track-card">
+        <a href="https://soundcloud.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/music/track-01.jpg" alt="Track Title 01" class="track-cover" />
+          <h2 class="track-title">Track Title 01</h2>
+          <p class="track-meta">2026 — SoundCloud ↗</p>
+        </a>
+      </article>
+
+      <!-- 曲・リリース2 -->
+      <article class="track-card">
+        <a href="https://soundcloud.com/" target="_blank" rel="noopener noreferrer">
+          <img src="images/music/track-02.jpg" alt="Track Title 02" class="track-cover" />
+          <h2 class="track-title">Track Title 02</h2>
+          <p class="track-meta">2025 — SoundCloud ↗</p>
+        </a>
+      </article>
+    </div>
+
+    <div class="music-footer-link">
+      <a href="https://soundcloud.com/" target="_blank" rel="noopener noreferrer">
+        All tracks on SoundCloud ↗
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 ITSUKI
+  </footer>
+
+</body>
+</html>
