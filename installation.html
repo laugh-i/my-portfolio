@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INSTALATION | ITSUKI YAMADA</title>
+  <link rel="icon" href="DSC04404.JPG" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 上部ナビゲーションバー（HOMEと共通） */
+    header {
+      width: 100%;
+      height: 76px;
+      background-color: #ffffff;
+      display: flex;
+      align-items: center;
+      padding: 0 8%;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: #111111;
+      margin-right: 12%;
+    }
+    nav {
+      display: flex;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333333;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: opacity 0.2s;
+    }
+    nav a:hover,
+    nav a.active {
+      opacity: 0.45;
+    }
+
+    /* インスタレーション作品エリア */
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .page-title {
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #666666;
+      margin-bottom: 48px;
+    }
+
+    /* 1作品ごとのブロック */
+    .work-item {
+      margin-bottom: 96px;
+    }
+    .work-item img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-bottom: 18px;
+      background-color: #f5f5f5;
+    }
+    .work-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .work-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .work-year {
+      font-size: 0.78rem;
+      color: #777777;
+      letter-spacing: 0.08em;
+    }
+    .work-desc {
+      font-size: 0.85rem;
+      line-height: 1.8;
+      color: #444444;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 20px;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: #888888;
+    }
+
+    /* スマホ表示の調整 */
+    @media (max-width: 768px) {
+      header {
+        height: auto;
+        padding: 18px 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .logo {
+        margin-right: 0;
+      }
+      nav {
+        gap: 16px;
+      }
+      .work-item {
+        margin-bottom: 64px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 上部メニュー -->
+  <header>
+    <a href="index.html" class="logo">ITSUKI yamada</a>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="music.html">MUSIC</a>
+      <a href="draw.html">DRAW</a>
+      <a href="photos.html">PHOTOS</a>
+      <a href="instalation.html" class="active">INSTALATION</a>
+      <a href="diary.html">DIARY</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">INSTALATION</h1>
+
+    <!-- 作品1（画像ファイル名や文章を書き換えて使います） -->
+    <article class="work-item">
+      <img src="DSC04404.JPG" alt="Installation Work 1" />
+      <div class="work-meta">
+        <h2 class="work-title">Work Title 01</h2>
+        <span class="work-year">2026 / Mixed Media</span>
+      </div>
+      <p class="work-desc">
+        作品の説明や展示場所、コンセプトなどをここに書きます。不要であればこの段落ごと消してもシンプルにまとまります。
+      </p>
+    </article>
+
+    <!-- 作品を増やすときは <article class="work-item"> 〜 </article> をコピーして追加 -->
+  </main>
+
+  <footer>
+    © 2026 ITSUKI
+  </footer>
+
+</body>
+</html>
